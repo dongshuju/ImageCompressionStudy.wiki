@@ -73,7 +73,7 @@ CRC(循环冗余检测)	| 4字节	| 存储用来检测是否有错误的循环�
 CRC(cyclic redundancy check)域中的值是对Chunk Type Code域和Chunk Data域中的数据进行计算得到的。CRC具体算法定义在ISO 3309和ITU-T V.42中，其值按下面的CRC码生成多项式进行计算：CRC(cyclic redundancy check)域中的值是对Chunk Type Code域和Chunk Data域中的数据进行计算得到的。CRC具体算法定义在ISO 3309和ITU-T V.42中，其值按下面的CRC码生成多项式进行计算：
 
 > x^32+x^26+x^23+x^22+x^16+x^12+x^11+x^10+x^8+x^7+x^5+x^4+x^2+x+1
-
+### 
 PNG定义了两种类型的数据块：一种是PNG文件必须包含、读写软件也都必须要支持的关键块（critical chunk）；另一种叫做辅助块（ancillary chunks），PNG允许软件忽略它不认识的附加块。这种基于数据块的设计，允许PNG格式在扩展时仍能保持与旧版本兼容。
 
 关键数据块中有4个标准数据块：
@@ -86,4 +86,27 @@ PNG定义了两种类型的数据块：一种是PNG文件必须包含、读写�
 
 除了表示数据块开始的IHDR必须放在最前面， 表示PNG文件结束的IEND数据块放在最后面之外，其他数据块的存放顺序没有限制。
 
+####  辅助数据块
 
+PNG文件格式规范制定的10个辅助数据块是：
+
+(1) 背景颜色数据块bKGD(background color)。
+
+(2) 基色和白色度数据块cHRM(primary chromaticities and white point)。所谓白色度是指当R＝G＝B＝最大值时在显示器上产生的白色度。
+
+(3) 图像γ数据块gAMA(image gamma)。
+
+(4) 图像直方图数据块hIST(image histogram)。
+
+(5) 物理像素尺寸数据块pHYs(physical pixel dimensions)。
+
+(6) 样本有效位数据块sBIT(significant bits)。
+
+(7) 文本信息数据块tEXt(textual data)。
+
+(8) 图像最后修改时间数据块tIME (image last-modification time)。
+
+(9) 图像透明数据块tRNS (transparency)。
+
+(10) 压缩文本数据块zTXt (compressed textual data)。
+ 
