@@ -110,3 +110,9 @@ PNG文件格式规范制定的10个辅助数据块是：
 
 (10) 压缩文本数据块zTXt (compressed textual data)。
  
+
+> [PNG](http://dev.gameres.com/Program/Visual/Other/PNGFormat.htm)
+
+> [PNG Wiki](https://zh.wikipedia.org/wiki/PNG)
+
+> [PNG 官方站](http://www.libpng.org/pub/png/)
