@@ -10,3 +10,6 @@ iOS从磁盘加载一张图片，使用UIImageVIew显示在屏幕上，需要经
    6.1 如果数据没有字节对齐，Core Animation会再拷贝一份数据，进行字节对齐。
 
    6.2 GPU处理位图数据，进行渲染。
+
+
+> [FastImageCache解析](https://blog.cnbang.net/tech/2578/)
